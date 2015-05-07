@@ -2,14 +2,14 @@
 
 The media player on this web page can be operated from anywhere on the page using the following keystrokes:
 
-[modifier keys] + p or spacebar = Play/Pause
-[modifier keys] + s = Stop
-[modifier keys] + r = Rewind
-[modifier keys] + f = Forward
-[modifier keys] + m = Mute
-[modifier keys] + c = Captions
-[modifier keys] + n = Turn on descriptions
-[modifier keys] + h = Help
+* [modifier keys] + p or spacebar = Play/Pause
+* [modifier keys] + s = Stop
+* [modifier keys] + r = Rewind
+* [modifier keys] + f = Forward
+* [modifier keys] + m = Mute
+* [modifier keys] + c = Captions
+* [modifier keys] + n = Turn on descriptions
+* [modifier keys] + h = Help
 
 Note that modifier keys (Shift, Alt, and Control) can be assigned within Preferences. Some shortcut key combinations might conflict with keys used by your browser and/or other software applications. Try various combinations of modifier keys to find one that works for you.
 
