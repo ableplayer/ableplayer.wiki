@@ -1,1 +1,1 @@
-Welcome to the ableplayer wiki!
+The Able Player wiki is open to anyone, and is intended for collecting and organizing community ideas and feedback  related to particular issues. See the list of wiki pages under the <em>Pages</me> heading on this page. To contribute to any of these wiki pages, navigate to that page and select the "Edit" button (actually a link, but looks like a button). 
